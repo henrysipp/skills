@@ -1,9 +1,11 @@
 {
   "name": "general-skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Language-agnostic workflow skills",
   "author": {
     "name": "Henry Sipp"
   },
-  "skills": ["./skills/"]
+  "skills": [
+    "./skills/"
+  ]
 }

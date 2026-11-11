@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grill"
+  short_description: "Stress-test a plan through focused questions"
+  default_prompt: "Use $grilling to interview me about my plan or idea until we reach shared understanding."
