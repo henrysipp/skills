@@ -63,8 +63,10 @@ lost on update, so always change the repo, not the cache.
 
 - **Skills** map cleanly to all three tools; the only per-tool difference is
   the small `openai.yaml` shim (derivable from the SKILL.md frontmatter).
-- **Subagents** work in Claude and Cursor. Register each one in the Claude
-  manifest's `agents` array, while Cursor picks up the whole `./agents/` dir.
+- **Subagents** work in Claude and Cursor. Claude auto-discovers the plugin's
+  `agents/` dir, and listing them in the manifest's `agents` field actually
+  stops them loading, so leave it out. Cursor needs `"agents": "./agents/"` in
+  its manifest.
   Codex has no subagent primitive, so a skill that dispatches one should tell
   Codex to read the agent file and run it inline.
 - **Cursor** reads SKILL.md natively (Cursor 2.4+); plugin manifest support
