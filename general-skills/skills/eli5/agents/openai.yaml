@@ -1,0 +1,4 @@
+interface:
+  display_name: "ELI5"
+  short_description: "Explain simply with a visual HTML artifact"
+  default_prompt: "Use $eli5 to explain this topic to a complete novice in a visual HTML artifact."

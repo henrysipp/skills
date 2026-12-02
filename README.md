@@ -22,9 +22,9 @@ codex plugin add swift-skills@henry-skills
 codex plugin add general-skills@henry-skills
 ```
 
-Cursor: no third-party marketplace registration. Install from GitHub via
-Customize → Rules → Remote Rule (repo URL), or publish to cursor.com/marketplace.
-Local dev: copy the plugin dir into `~/.cursor/plugins/local/`.
+Cursor: import the repo as a team marketplace (it reads
+`.cursor-plugin/marketplace.json`), or for local dev copy the plugin dir into
+`~/.cursor/plugins/local/`.
 
 Local checkout works too — point `marketplace add` at the repo path instead of
 `owner/repo`. Installs are cached copies either way; pull updates with
@@ -33,7 +33,7 @@ Local checkout works too — point `marketplace add` at the repo path instead of
 ## Layout
 
 ```
-plugins/<plugin>/                 a plugin, shared verbatim by all three tools
+<plugin>/                         a plugin at the repo root, shared verbatim by all three tools
   .claude-plugin/plugin.json      Claude plugin manifest
   .codex-plugin/plugin.json       Codex plugin manifest
   .cursor-plugin/plugin.json      Cursor plugin manifest
@@ -41,19 +41,20 @@ plugins/<plugin>/                 a plugin, shared verbatim by all three tools
     SKILL.md                      Claude/Cursor read this (frontmatter: name, description)
     agents/openai.yaml            Codex reads this (display_name, default_prompt)
     references/                   supporting docs the skill loads on demand
-agents/                           subagents (Claude/Cursor; empty for now)
+  agents/<name>.md                subagents (Claude/Cursor; frontmatter: name, description, tools)
 
 .claude-plugin/marketplace.json   Claude marketplace catalog
 .agents/plugins/marketplace.json  Codex marketplace catalog
+.cursor-plugin/marketplace.json   Cursor marketplace catalog
 ```
 
-Plugins must live in a subdirectory (`plugins/<name>`), not at the repo root —
-Codex refuses root-as-plugin, and its installer copies files (skipping
-symlinks), so the plugin dir holds the real skill content.
+Each plugin gets its own top-level dir, the same way cursor/plugins lays out
+pstack and friends. Codex refuses a repo-root plugin and its installer skips
+symlinks, so every plugin dir holds the real skill content.
 
 ## Updating skills
 
-Edit under `plugins/<plugin>/skills/`, bump `version` in that plugin's three
+Edit under `<plugin>/skills/`, bump `version` in that plugin's three
 plugin.json manifests, commit. Consumers pick it up on their next marketplace
 update. Installed copies live in each tool's plugin cache — edits there are
 lost on update, so always change the repo, not the cache.
@@ -62,6 +63,9 @@ lost on update, so always change the repo, not the cache.
 
 - **Skills** map cleanly to all three tools; the only per-tool difference is
   the small `openai.yaml` shim (derivable from the SKILL.md frontmatter).
-- **Subagents** work in Claude and Cursor. Codex has no subagent primitive.
+- **Subagents** work in Claude and Cursor. Register each one in the Claude
+  manifest's `agents` array, while Cursor picks up the whole `./agents/` dir.
+  Codex has no subagent primitive, so a skill that dispatches one should tell
+  Codex to read the agent file and run it inline.
 - **Cursor** reads SKILL.md natively (Cursor 2.4+); plugin manifest support
   landed in 2.5.

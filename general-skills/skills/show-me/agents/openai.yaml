@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show Me"
+  short_description: "Explain visually with concise diagrams"
+  default_prompt: "Use $show-me to explain the current topic visually with concise diagrams or sketches."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove It Works"
+  short_description: "Verify the real output, not a proxy"
+  default_prompt: "Use $prove-it-works to verify the task against its real output or behavior."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explain This"
+  short_description: "Build lasting understanding of an artifact"
+  default_prompt: "Use $explain-this to help me understand this artifact, checking comprehension and supporting review."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create PR"
+  short_description: "Lint, commit and open a draft GitHub PR"
+  default_prompt: "Use $create-pr to lint, commit and open a draft pull request for these changes."
