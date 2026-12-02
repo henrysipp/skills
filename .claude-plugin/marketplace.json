@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "swift-skills",
-      "source": "./plugins/swift-skills",
+      "source": "./swift-skills",
       "description": "Swift concurrency, SwiftUI patterns, performance auditing, and iOS debugging skills",
       "category": "development",
       "keywords": [
@@ -20,25 +20,12 @@
     },
     {
       "name": "general-skills",
-      "source": "./plugins/general-skills",
+      "source": "./general-skills",
       "description": "Language-agnostic workflow skills",
       "category": "productivity",
       "keywords": [
         "writing",
         "communication"
-      ]
-    },
-    {
-      "name": "night-shift",
-      "source": "./plugins/night-shift",
-      "description": "Spec-driven overnight agent loop with persona review gates, morning review, and postmortems",
-      "category": "productivity",
-      "keywords": [
-        "workflow",
-        "autonomous",
-        "specs",
-        "review",
-        "tdd"
       ]
     }
   ]

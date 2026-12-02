@@ -1,0 +1,4 @@
+interface:
+  display_name: "No Comments"
+  short_description: "Strip comments from a diff and fix what they were papering over"
+  default_prompt: "Use $no-comments on the current diff against main."

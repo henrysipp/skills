@@ -1,0 +1,21 @@
+{
+  "name": "henry-skills",
+  "owner": {
+    "name": "Henry Sipp"
+  },
+  "metadata": {
+    "description": "Shared skills and agents for Claude Code, Codex, and Cursor"
+  },
+  "plugins": [
+    {
+      "name": "swift-skills",
+      "source": "swift-skills",
+      "description": "Swift concurrency, SwiftUI patterns, performance auditing, and iOS debugging skills"
+    },
+    {
+      "name": "general-skills",
+      "source": "general-skills",
+      "description": "Language-agnostic workflow skills"
+    }
+  ]
+}

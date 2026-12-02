@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Verification Skill"
+  short_description: "Generate a project-local skill that drives the real app and captures proof"
+  default_prompt: "Use $create-verification-skill to generate a verification skill for this repo."
