@@ -16,14 +16,16 @@ Write so it reads like an engineer wrote it, not a polished AI writeup. "Me" bel
 
 ## Writing as me (design docs, PR descriptions, tickets, Slack)
 - Sound like an engineer's notes rather than a polished AI writeup. Contractions, "w/", "etc" and "imo" are fine.
+- Make the thing that acts the subject: "The link opens the dashboard", not "Users click the link and land on the dashboard".
 - Give each idea its own sentence, and split a sentence that carries two ideas or that the reader has to reread.
 - Write a single idea as one connected sentence (use "and", "so", "if", "without"). Don't split it into a statement plus a short tacked-on sentence, don't tack on ", no X" fragments, and don't use question-then-answer ("Already signed in? Skip…"). That staccato setup/payoff rhythm reads as AI writing.
-  - "It only sees the punch list, nothing else." → "Each trade gets one anonymous link user that can only see the punch list."
-  - "No refresh token, so a revoked link dies within the hour." → "We don't return a refresh token, so a revoked link stops working within the hour."
-  - "Trades click it and land straight on their punch list, no sign-in." → "Trades click the link and land on their punch list without having to sign in."
-  - "Link users only see their trade's punch list. Anything else kicks them to a real sign-in." → "Link users can only see their trade's punch list and get sent to a real sign-in if they go anywhere else."
-  - "Revoking a link stops new redeems. Anyone already in gets kicked when their token expires (1hr)." → "Revoking a link stops new redeems, and anyone already in gets kicked out when their 1hr token expires."
-  - "Already signed in for real? Skip redeeming and go straight to the punch list." → "If they're already signed in for real we skip redeeming and send them straight to the punch list."
+  - "The worker only reads the queue, nothing else." → "The worker can only read the queue."
+  - "No retry, so a failed upload is gone for good." → "We don't retry, so a failed upload is lost."
+  - "Users click the link and land on the dashboard, no login." → "The link opens the dashboard without a login."
+  - "Guests only see public pages. Anything else redirects them to login." → "Guests can only see public pages, and other pages redirect them to login."
+  - "Rotating a key blocks new requests. Existing sessions die when their cache expires (5min)." → "Rotating a key blocks new requests, and existing sessions end when their 5min cache expires."
+  - "Cache hit? Skip the fetch and render right away." → "On a cache hit we render without fetching."
+- A rewrite should come out no longer than what it replaces. If the fix adds words, it's adding explanation, not fixing rhythm.
 - State the decision rather than the deliberation: "We reuse the webapp client." instead of "After weighing the options, we decided that reusing…"
 - Keep lists short, around 5 bullets rather than 12, and cut anything that repeats another section, states how things normally work, or that a reviewer won't miss.
 - Don't use "This ensures that…", "In order to…", "Note that…", em-dash asides, or a bolded lead-in on every bullet.
@@ -36,11 +38,13 @@ Write so it reads like an engineer wrote it, not a polished AI writeup. "Me" bel
 - Lists of three that only exist because three sounds complete.
 - Trailing "-ing" phrases that add no fact, like "…, ensuring reliability" or "…, highlighting the need for X".
 - Abstract metaphor nouns like substrate, wedge, vector, nexus, primitive, harness, surface, scaffolding, paradigm, ratchet, north star and flywheel, where the concrete word works.
+- Figurative verbs where a literal one exists, like "dies", "kicks you out", "lands on" or "gone for good". Say "ends", "redirects", "opens" or "is lost".
+- Intensifiers that add no fact, like "right away", "straight", "for good", "just" and "really".
 - Decorative emojis.
 
 ## Code comments
 - Only comment what the code can't say, like a security reason, a hidden dependency (another repo, an external service, ordering that matters) or a non-obvious "why". If a name, type or rule already says it, write nothing, and when in doubt leave it out.
 - Write one plain line that leads with the fact and stops, without a trailing "so that…", "i.e." or "(see X)", or a second sentence restating the first.
-  - Bad: "Signs in as a trade's anonymous link user (see ensureLinkUserCredentials) and returns only its ID token, never the refresh or access tokens, so a redeemed link can't outlive the ID token's expiry."
-  - Good: "Signs in as the trade's link user and returns only its ID token."
+  - Bad: "Signs in as the guest service account (see ensureGuestCredentials) and returns only its ID token, never the refresh or access tokens, so a shared link can't outlive the ID token's expiry."
+  - Good: "Signs in as the guest account and returns only its ID token."
 - Only add doc comments to exported things whose name leaves something important out, and in a list only comment the entry that surprises.
