@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prune Agent Docs"
+  short_description: "Turn agent-facing prose into checks and ablate the rest"
+  default_prompt: "Use $prune-agent-docs to audit this repo's agent-facing docs, move enforceable rules into code, and ablation-test what's left."
