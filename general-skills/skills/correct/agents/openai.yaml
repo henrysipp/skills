@@ -1,0 +1,4 @@
+interface:
+  display_name: "Correct"
+  short_description: "Make repeated agent mistakes impossible in this repo"
+  default_prompt: "Use $correct to find the mistakes agents keep repeating in this repo and enforce a fix for each."

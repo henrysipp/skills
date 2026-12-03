@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Changes"
+  short_description: "QA the current branch in the iOS Simulator"
+  default_prompt: "Use $test-changes to drive the changed flows in the iOS Simulator and record evidence for the PR."

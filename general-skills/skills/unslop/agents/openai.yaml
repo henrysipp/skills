@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Write replies, PRs, docs and comments in my style"
+  default_prompt: "Use $unslop to rewrite this text in my style."

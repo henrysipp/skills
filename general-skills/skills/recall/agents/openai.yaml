@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recall"
+  short_description: "Rebuild recent working context into a current-state brief"
+  default_prompt: "Use $recall to catch me up on my recent work and where I left off."
