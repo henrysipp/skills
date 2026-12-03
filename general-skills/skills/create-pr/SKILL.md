@@ -25,7 +25,7 @@ Create the PR with the `gh` CLI. Default to a **draft** PR.
 
 **Title:** short and descriptive. If there's an associated ticket (Linear, Jira, Shortcut, GitHub issue), include its key in the format `[PROJ-123]`.
 
-**Body:** concise, prefer bulleted lists, no "Testing steps" list. If there's a ticket, link it at the top. Then these sections, in order:
+**Body:** write the AI sections through the `unslop` skill. Concise, prefer bulleted lists, no "Testing steps" list. If there's a ticket, link it at the top. Then these sections, in order:
 
 1. `## Summary` with the body `TODO: Fill out`, for a human to write.
 2. `## Completed Test Plan` with the body `TODO: Fill out`, for a human to write.
