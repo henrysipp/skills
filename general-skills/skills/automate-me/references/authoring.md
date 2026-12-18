@@ -12,7 +12,7 @@ Start with the smallest instruction that would change the next agent's behavior.
 
 ## Using the bundled example
 
-If available, inspect [Henry Mode](../../henry-mode/SKILL.md) for layout and the [pstack index](../../henry-mode/references/principles.md) for candidate rules. Use the structure without copying another person's defaults. For a different destination, make references portable by bundling selected files with their license or pointing to stable sibling skills. Never point a source file at an installed cache or a temporary folder.
+If available, inspect the inline principle index in [Henry Mode](../../henry-mode/SKILL.md) for layout and candidate rules. Keep each reusable principle in its own sibling `principle-<name>/SKILL.md` and link directly to it from the mode and relevant playbooks. Use the structure without copying another person's defaults. For a different destination, make references portable by bundling selected files with their license or pointing to stable sibling skills. Never point a source file at an installed cache or a temporary folder.
 
 On refresh, preserve the user’s chosen subset of principles and the workstreams they belong to. Keep the index and the playbook links in sync. For a mode with playbooks, route by desired outcome. Put shared approval and delivery behavior in the entry point. Give each playbook a starting observation, a proposal, an implementation step and a check that could fail. A read-only playbook finishes with evidence. Link each relevant principle at the decision it affects. For conflicts, record the user's choice where the agent encounters it.
 

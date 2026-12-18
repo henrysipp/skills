@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model the Domain"
+  short_description: "Replace scattered branches with a domain model"
+  default_prompt: "Use $principle-model-the-domain to model the valid states and transitions for this feature."

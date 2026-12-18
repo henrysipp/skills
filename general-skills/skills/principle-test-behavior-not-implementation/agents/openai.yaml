@@ -1,0 +1,4 @@
+interface:
+  display_name: "Test Behavior, Not Implementation"
+  short_description: "Test observable behavior across refactors"
+  default_prompt: "Use $principle-test-behavior-not-implementation to design a test that catches this regression and survives a refactor."

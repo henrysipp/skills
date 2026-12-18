@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exhaust the Design Space"
+  short_description: "Compare competing designs before building"
+  default_prompt: "Use $principle-exhaust-the-design-space to sketch competing designs for this interaction and recommend one."

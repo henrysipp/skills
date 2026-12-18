@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fix Root Causes"
+  short_description: "Find the first state that went wrong"
+  default_prompt: "Use $principle-fix-root-causes to trace this symptom back to its cause and show the evidence."

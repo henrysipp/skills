@@ -1,0 +1,4 @@
+interface:
+  display_name: "Foundational Thinking"
+  short_description: "Choose the data model and order of work first"
+  default_prompt: "Use $principle-foundational-thinking to show the core types, access patterns and order of work."

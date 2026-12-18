@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boundary Discipline"
+  short_description: "Validate external data at system boundaries"
+  default_prompt: "Use $principle-boundary-discipline to trace where outside inputs become trusted internal values."

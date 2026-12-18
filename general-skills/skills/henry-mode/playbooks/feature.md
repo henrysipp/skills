@@ -1,13 +1,13 @@
 # Feature
 
-Trace the closest existing flow. Use [Foundational Thinking](../references/pstack/foundational-thinking.md) to identify the core type, the owner of each value and the smallest working path through the system.
+Trace the closest existing flow. Use [Foundational Thinking](../../principle-foundational-thinking/SKILL.md) to identify the core type, the owner of each value and the smallest working path through the system.
 
 | Decision | Principle |
 | --- | --- |
-| The requirement seems to need a special case | [Redesign from First Principles](../references/pstack/redesign-from-first-principles.md). Sketch the design if this had been required on day one. |
-| No existing pattern fits | [Exhaust the Design Space](../references/pstack/exhaust-the-design-space.md). Compare two or three sketches and recommend one. |
-| State can be contradictory | [Model the Domain](../references/pstack/model-the-domain.md) and [Type System Discipline](../references/pstack/type-system-discipline.md). Show which states the type permits. |
-| Data crosses a trust or framework boundary | [Boundary Discipline](../references/pstack/boundary-discipline.md). Identify where external data becomes a validated value. |
+| The requirement seems to need a special case | [Redesign from First Principles](../../principle-redesign-from-first-principles/SKILL.md). Sketch the design if this had been required on day one. |
+| No existing pattern fits | [Exhaust the Design Space](../../principle-exhaust-the-design-space/SKILL.md). Compare two or three sketches and recommend one. |
+| State can be contradictory | [Model the Domain](../../principle-model-the-domain/SKILL.md) and [Type System Discipline](../../principle-type-system-discipline/SKILL.md). Show which states the type permits. |
+| Data crosses a trust or framework boundary | [Boundary Discipline](../../principle-boundary-discipline/SKILL.md). Identify where external data becomes a validated value. |
 
 Show the caller, schema or UI and the proposed checks. Wait for approval before building.
 

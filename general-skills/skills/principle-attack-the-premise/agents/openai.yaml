@@ -1,0 +1,4 @@
+interface:
+  display_name: "Attack the Premise"
+  short_description: "Test the assumption behind repeated failures"
+  default_prompt: "Use $principle-attack-the-premise to identify and test the assumption shared by the failed fixes."

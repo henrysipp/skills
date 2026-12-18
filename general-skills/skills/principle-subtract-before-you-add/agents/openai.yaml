@@ -1,0 +1,4 @@
+interface:
+  display_name: "Subtract Before You Add"
+  short_description: "Find what can go before adding new code"
+  default_prompt: "Use $principle-subtract-before-you-add to identify redundant code to remove before extending this feature."

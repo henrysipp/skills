@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove It Works (Principle)"
+  short_description: "Choose direct evidence for the claimed result"
+  default_prompt: "Use $principle-prove-it-works to identify the real outcome and verify it directly."

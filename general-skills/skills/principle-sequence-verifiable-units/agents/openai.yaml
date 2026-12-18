@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sequence Work into Verifiable Units"
+  short_description: "Split work into steps with a check after each"
+  default_prompt: "Use $principle-sequence-verifiable-units to order the changes into small units and specify how to verify each one."
