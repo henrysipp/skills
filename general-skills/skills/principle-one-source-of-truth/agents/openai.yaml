@@ -1,0 +1,4 @@
+interface:
+  display_name: "One Source of Truth"
+  short_description: "Find who owns state and remove competing copies"
+  default_prompt: "Use $principle-one-source-of-truth to trace who writes this value and where it is read."

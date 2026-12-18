@@ -1,0 +1,4 @@
+interface:
+  display_name: "Show the Shape"
+  short_description: "Show the call site, schema, or UI before building"
+  default_prompt: "Use $principle-show-the-shape to show me how this change would look before implementing it."

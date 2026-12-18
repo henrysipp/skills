@@ -1,0 +1,4 @@
+interface:
+  display_name: "Automate Me"
+  short_description: "Create or refresh a personal mode from chat history"
+  default_prompt: "Use $automate-me to create or update my mode from recent Codex chats in this project."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Henry Mode"
+  short_description: "Show the design first, then build and verify"
+  default_prompt: "Use $henry-mode to show me the proposed change and wait for approval before building."

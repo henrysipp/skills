@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native First"
+  short_description: "Check existing tools before adding a dependency"
+  default_prompt: "Use $principle-native-first to compare the built-in option with the proposed dependency."
