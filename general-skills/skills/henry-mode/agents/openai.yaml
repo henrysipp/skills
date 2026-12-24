@@ -1,4 +1,4 @@
 interface:
   display_name: "Henry Mode"
-  short_description: "Show the design first, then build and verify"
-  default_prompt: "Use $henry-mode to show me the proposed change and wait for approval before building."
+  short_description: "Henry's engineering workflow, playbooks, and principles"
+  default_prompt: "Use $henry-mode for this engineering work, following Henry's workflow, playbooks, and principles."
